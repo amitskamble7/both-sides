@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="light" data-bg="rose">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -17,6 +17,11 @@
    on a white page. Where DeshGujarat uses its yellow (squares, menu hover, Featured, box tops), INVC uses its red. */
 :root{--gut:24px;--bg:#fff;--card:#fff;--text:#161616;--muted:#5f5b5b;--line:#e7e3e3;--rule:#161616;--kick:#ba131b;--red:#ba131b;
   --ph:#efecec;--fs:1;--serif:"Source Serif 4",Georgia,serif;--sans:Inter,system-ui,"Segoe UI",sans-serif}
+/* Two backgrounds for INVC to choose from (Amit, 2 Dec), switched in the preview bar. DeshGujarat's off-white is a
+   pale tint of its yellow symbol; "rose ivory" is a pale tint of INVC red, the same idea (shown first); "cool grey" is
+   neutral, where the red stands out most. Cards stay a shade lighter than the page. */
+html[data-bg=rose]{--bg:#fbf5f2;--card:#fffdfc;--line:#ebe0dc;--ph:#f2e9e5}
+html[data-bg=grey]{--bg:#f2f3f5;--card:#fff;--line:#e2e4e8;--ph:#e8eaee}
 html[data-theme=dark]{color-scheme:dark;--bg:#141313;--card:#1d1b1b;--text:#ece8e8;--muted:#a8a2a2;--line:#302d2d;--rule:#cfc8c8;--kick:#ff6b70;--ph:#262323}
 html[data-text="1"]{--fs:1.12}
 html[data-text="2"]{--fs:1.25}
@@ -31,7 +36,13 @@ img{display:block;max-width:100%}
 .ph img{width:100%;height:100%;object-fit:cover}
 
 /* the preview bar */
-.pv{background:#000;color:#cfd3da;font:13px/1.4 system-ui,"Segoe UI",Arial,sans-serif;padding:8px 16px}
+.pv{display:flex;align-items:center;justify-content:space-between;gap:8px 14px;flex-wrap:wrap;background:#000;color:#cfd3da;font:13px/1.4 system-ui,"Segoe UI",Arial,sans-serif;padding:7px 16px}
+.bgsw{display:flex;align-items:center;gap:3px;background:#1c1f25;border-radius:20px;padding:3px 3px 3px 12px;flex:none}
+.bgsw span{margin-right:6px;color:#9aa1ab}
+.bgsw button{border:0;background:none;color:#cfd3da;padding:3px 11px;border-radius:16px;cursor:pointer;font:12.5px/1.4 system-ui,"Segoe UI",Arial,sans-serif}
+.bgsw button.on{background:#fff;color:#111}
+/* the logo is a JPG on white: on a tinted page its white takes the page colour */
+html:not([data-theme=dark]) .mast .logo img,html:not([data-theme=dark]) .mlogo img,html:not([data-theme=dark]) footer .flogo img{mix-blend-mode:multiply}
 .pv b{color:#fff}
 .pv .note-s{display:none}
 
@@ -185,6 +196,9 @@ footer.site .credit{display:block;font-size:11.5px;margin-top:4px}
   :root{--gut:16px}
   .pv .note{display:none}
   .pv .note-s{display:inline;font-size:12px}
+  .bgsw span{display:none}
+  .bgsw{padding:3px}
+  .bgsw button{padding:3px 8px;font-size:12px}
   .adtop,.brand,.tagl{display:none}
   .mast{display:block;padding:0 var(--gut)}
   .topline{flex-direction:row;align-items:center;justify-content:space-between;padding:7px 0;font-size:12px}
@@ -230,7 +244,8 @@ footer.site .credit{display:block;font-size:11.5px;margin-top:4px}
 </style>
 </head>
 <body>
-<div class="pv"><b>INVC</b> <span class="note">· a refreshed website · Design preview by Both Sides, not the live website · real stories and pictures from internationalnewsandviews.com, 2 Dec 2026</span><span class="note-s">· design preview by Both Sides, not the live site</span></div>
+<div class="pv"><span><b>INVC</b> <span class="note">· a refreshed website · Design preview by Both Sides, not the live website · real stories and pictures from internationalnewsandviews.com, 2 Dec 2026</span><span class="note-s">· design preview by Both Sides, not the live site</span></span>
+<span class="bgsw" role="group" aria-label="Page background"><span>Background</span><button type="button" data-bg="rose" class="on">Rose ivory</button><button type="button" data-bg="grey">Cool grey</button></span></div>
 
 <div class="adtop"><div class="ad"><span class="lbl">Advertisement</span>
   <a class="house yt" href="https://www.youtube.com/channel/UC1uhiOenq6o8UzxMMmyo26A"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><rect width="30" height="21" rx="5" fill="#ff0033"/><path d="M12 6l8 4.5-8 4.5z" fill="#fff"/></svg><span><b>Watch INVC News on YouTube</b><small>India and the world, on video</small></span><i>Subscribe</i></a>
@@ -310,6 +325,10 @@ footer.site .credit{display:block;font-size:11.5px;margin-top:4px}
   function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   var t = load("invc-preview-theme"); if (t === "dark" || t === "light") root.setAttribute("data-theme", t);
   var s = load("invc-preview-text"); if (s === "1" || s === "2") root.setAttribute("data-text", s);
+  var bgs = document.querySelectorAll(".bgsw button");
+  function setBg(v) { root.setAttribute("data-bg", v); bgs.forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-bg") === v); }); }
+  var b0 = load("invc-preview-bg"); if (b0 === "rose" || b0 === "grey") setBg(b0);
+  bgs.forEach(function (b) { b.addEventListener("click", function () { var v = b.getAttribute("data-bg"); setBg(v); save("invc-preview-bg", v); }); });
   document.querySelector(".tbtn").addEventListener("click", function () {
     var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
     root.setAttribute("data-theme", next); save("invc-preview-theme", next);
