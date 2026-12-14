@@ -1,0 +1,11 @@
+The two font files in this folder, served to computers only (phones use their own fonts):
+
+noto-serif-latin.woff2   Noto Serif, variable weight, Latin subset (Fontsource build of Google Fonts v33)
+                         Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
+roboto-latin.woff2       Roboto, variable weight, Latin subset (Fontsource build of Google Fonts v51)
+                         Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-3-classic)
+
+Both are licensed under the SIL Open Font License, Version 1.1 (OFL-1.1.txt beside this file), which allows them to
+be used, embedded and redistributed with a website. Fetched 14 Dec 2026 from
+https://cdn.jsdelivr.net/fontsource/fonts/<family>:vf@latest/latin-wght-normal.woff2
+In the page they carry the names "INVC Serif" and "INVC Sans" (see the note in template-fast.html).
