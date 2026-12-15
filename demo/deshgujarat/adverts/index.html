@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeshGujarat adverts: 3 Google + 3 agency (mock-up, 15 Dec 2026)</title>
+<style>
+:root{--bg:#FAF7F0;--text:#1d1b17;--muted:#77716a;--line:#e3ded3;--pic:#d9d4c8;--g:#1e7b34;--gbg:#e2f2e5;--a:#1d58b8;--abg:#e1eafb}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;background:#2a2926;color:#eee}
+.bar{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:10px 14px;background:#1c1b19;border-bottom:1px solid #444}
+.grp{display:flex;border:1px solid #555;border-radius:8px;overflow:hidden}
+.grp button,.btn{background:#2a2926;color:#ddd;border:0;padding:7px 12px;font:inherit;cursor:pointer}
+.grp button+button{border-left:1px solid #555}
+.grp button.on{background:#f3efe6;color:#111;font-weight:600}
+.btn{border:1px solid #555;border-radius:8px}
+.legend{display:flex;gap:14px;font-size:13px;color:#ccc}
+.dot{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.note{width:100%;font-size:12.5px;color:#aaa}
+.stage{padding:16px;display:flex;justify-content:center}
+.wrap{position:relative}
+.device{position:absolute;left:0;top:0;transform-origin:0 0;overflow:hidden;background:var(--bg);color:var(--text);border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,.55)}
+.scroller{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden}
+/* the site */
+.head{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}
+.head .in{display:flex;align-items:center;gap:22px;padding:12px 20px;max-width:1180px;margin:0 auto}
+.logo{font:700 24px Georgia,serif;letter-spacing:-.5px}
+.nav{display:flex;gap:16px;font:600 12px system-ui;letter-spacing:.06em;text-transform:uppercase;color:#444}
+.page{max-width:1180px;margin:0 auto;padding:22px 20px 140px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:44px}
+.phone .page{display:block;padding:14px 16px 120px}
+.phone .nav{display:none}
+.phone .head .in{padding:10px 16px}
+.kick{font:700 11px system-ui;letter-spacing:.12em;text-transform:uppercase;color:#b4472a}
+h1{font:700 34px/1.15 Georgia,serif;margin:6px 0 10px}
+.phone h1{font-size:27px}
+.by{color:var(--muted);font-size:13px;margin-bottom:14px}
+.pic{background:var(--pic);aspect-ratio:16/9;border-radius:6px;display:grid;place-items:center;color:#8a8478;font-size:13px}
+.cap{color:var(--muted);font-size:12.5px;margin:6px 0 16px}
+.body p{font:18px/1.6 Georgia,serif;margin:0 0 18px}
+.ph{color:#9b958a}
+.ad{text-align:center;margin:8px auto 26px;max-width:100%}
+.lbl{display:block;font:600 10px/1 system-ui;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.slot{margin:0 auto;max-width:100%;border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:13px}
+.slot b{font-size:15px}
+.g{background:var(--gbg);border:1.5px solid var(--g);color:var(--g)}
+.a{background:var(--abg);border:1.5px solid var(--a);color:var(--a)}
+.rows .row{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.phone .rows .row{grid-template-columns:minmax(0,1fr) 96px}
+.row h3{font:700 18px/1.3 Georgia,serif;margin:0 0 4px}
+.row .t{background:var(--pic);border-radius:4px;aspect-ratio:4/3}
+.row .c{font:700 10.5px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.infeed{padding:22px 0;border-bottom:1px solid var(--line)}
+.infeed .ad{margin:0 auto}
+.rail{display:grid;gap:28px;align-content:start}
+.news{border:1px solid var(--line);border-radius:8px;padding:16px;background:#fffdf8}
+.news h4{font:700 18px Georgia,serif;margin:0 0 6px}
+.news .in{border:1px solid var(--line);border-radius:6px;padding:8px;color:#aaa;margin:10px 0}
+.news .go{background:#1d1b17;color:#fff;border-radius:6px;padding:8px;text-align:center;font-weight:600}
+.sticky{position:sticky;top:70px}
+.more h2{font:700 13px system-ui;letter-spacing:.12em;text-transform:uppercase;margin:30px 0 4px;border-top:2px solid var(--text);padding-top:10px}
+.lead{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:22px;margin-bottom:18px}
+.phone .lead{display:block}
+.lead h2{font:700 28px/1.2 Georgia,serif;margin:10px 0 0}
+.top h4{font:700 13px system-ui;letter-spacing:.12em;text-transform:uppercase;margin:0 0 6px}
+.top li{font:600 15px/1.35 Georgia,serif;padding:8px 0;border-bottom:1px solid var(--line);list-style:none}
+.top ul{margin:0;padding:0}
+/* over the page */
+.float{position:absolute;top:78px;right:18px;width:300px;height:250px;z-index:8;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.x{position:absolute;top:-10px;right:-10px;width:24px;height:24px;border-radius:50%;border:0;background:#333;color:#fff;font-size:14px;line-height:24px;cursor:pointer}
+.anchor{position:absolute;left:0;right:0;bottom:0;height:100px;z-index:9;background:#fff;border-top:1px solid #ccc;display:flex;align-items:center;justify-content:center;box-shadow:0 -4px 14px rgba(0,0,0,.12)}
+.phone .anchor{height:70px}
+.anchor .slot{width:728px;height:90px}
+.phone .anchor .slot{width:320px;height:60px}
+.vig{position:absolute;inset:0;z-index:12;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center}
+.vig .slot{width:560px;height:440px;background:#fff;position:relative}
+.phone .vig .slot{width:320px;height:480px}
+.vig .close{position:absolute;top:-36px;right:0;background:#fff;color:#111;border:0;border-radius:16px;padding:6px 12px;font:600 13px system-ui;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="bar">
+  <div class="grp" id="view"><button data-v="story" class="on">Story page</button><button data-v="front">Front page / section list</button></div>
+  <div class="grp" id="screen"><button data-v="computer" class="on">Computer</button><button data-v="phone">Phone</button></div>
+  <div class="grp" id="fill"><button data-v="filled" class="on">Adverts filled</button><button data-v="empty">No adverts (all empty)</button></div>
+  <button class="btn" id="showvig">Show Google full-screen advert</button>
+  <div class="legend"><span><i class="dot" style="background:#1e7b34"></i>Google (3)</span><span><i class="dot" style="background:#1d58b8"></i>Agency, Playstream (3)</span></div>
+  <div class="note" id="note"></div>
+</div>
+<div class="stage"><div class="wrap" id="wrap"><div class="device" id="device"><div class="scroller" id="scroller"></div><div id="over"></div></div></div></div>
+<script>
+(function () {
+  var S = { view: 'story', screen: 'computer', fill: 'filled', vig: false };
+  var P = 'The story text runs on here for a few lines, the way a normal DeshGujarat report does, with names, places and numbers in it.';
+  function ad(kind, size, name, w, h) {
+    if (S.fill === 'empty') { return ''; } // an empty box closes: nothing is left on the page
+    var who = kind === 'g' ? 'Google advert' : 'Agency advert (Playstream)';
+    return '<div class="ad"><span class="lbl">Advertisement</span><div class="slot ' + kind + '" style="width:' + w + 'px;height:' + h + 'px"><b>' + who + '</b><span>' + name + '</span><span>' + size + '</span></div></div>';
+  }
+  function rows(from, to) {
+    var h = '';
+    for (var i = from; i <= to; i++) {
+      h += '<div class="row"><div><div class="c">Gujarat</div><h3>Story ' + i + ': a headline of a DeshGujarat story, one or two lines long</h3></div><div class="t"></div></div>';
+      if (i === 5) { h += S.fill === 'empty' ? '' : '<div class="infeed">' + ad('g', S.screen === 'phone' ? '300 × 250' : '728 × 90', 'first box, after story 5', S.screen === 'phone' ? 300 : 728, S.screen === 'phone' ? 250 : 90) + '</div>'; }
+      if (i === 12) { h += S.fill === 'empty' ? '' : '<div class="infeed">' + ad('a', '300 × 250', 'their In-article code, after story 12', 300, 250) + '</div>'; }
+    }
+    return h;
+  }
+  function rail() {
+    if (S.screen === 'phone') { return ''; }
+    return '<aside class="rail"><div class="news"><h4>Get DeshGujarat every morning</h4>The day\'s top stories in your inbox at 7 am.<div class="in">Your email address</div><div class="go">Subscribe</div></div>'
+      + (S.fill === 'empty' ? '' : '<div class="sticky">' + ad('a', '300 × 600', 'their Right Tall tower (stays in view)', 300, 600) + '</div>') + '</aside>';
+  }
+  function story() {
+    var b = '';
+    for (var i = 1; i <= 9; i++) {
+      b += '<p><span class="ph">Paragraph ' + i + '.</span> ' + P + '</p>';
+      if (i === 2) { b += ad('a', '300 × 250', 'their In-article code, after paragraph 2 (where their script puts it)', 300, 250); }
+    }
+    var end = ad('g', '300 × 250', 'the end box under every story', 300, 250);
+    return '<div class="page"><main><div class="kick">Ahmedabad</div><h1>Headline of the story goes here, as long as two lines</h1><div class="by">By DeshGujarat News Desk · 15 December 2026</div><div class="pic">Story picture</div><div class="cap">Picture caption</div><div class="body">' + b + '</div>' + end
+      + '<div class="more"><h2>More stories</h2><div class="rows">' + rows(1, 4) + '</div></div></main>' + rail() + '</div>';
+  }
+  function front() {
+    var top = '<div class="lead"><div><div class="pic">Lead story picture</div><h2>Lead story headline on the front page</h2></div><div class="top"><h4>Top stories</h4><ul><li>Top story one, a short headline</li><li>Top story two, a short headline</li><li>Top story three, a short headline</li><li>Top story four, a short headline</li></ul></div></div>';
+    return '<div class="page"><main>' + top + '<div class="rows">' + rows(1, 22) + '</div></main>' + rail() + '</div>';
+  }
+  function over() {
+    var h = '';
+    if (S.fill === 'filled') {
+      if (S.screen === 'computer') { h += '<div class="float slot a" id="flt"><button class="x" title="Close" id="fltx">×</button><b>Agency advert (Playstream)</b><span>their Top Right code: floats in the corner</span><span>300 × 250</span></div>'; }
+      h += '<div class="anchor" id="anc"><div class="slot g"><b>Google bottom bar</b><span>stays at the bottom of the screen</span></div></div>';
+      if (S.vig) { h += '<div class="vig"><div class="slot g"><button class="close" id="vigx">Close ×</button><b>Google full-screen advert</b><span>shows now and then when the reader opens the next page</span></div></div>'; }
+    }
+    return h;
+  }
+  function render() {
+    var phone = S.screen === 'phone';
+    var dev = document.getElementById('device');
+    dev.className = 'device ' + S.screen;
+    var W = phone ? 375 : 1280, H = phone ? 780 : 760;
+    var avail = Math.max(320, document.documentElement.clientWidth - 32);
+    var k = Math.min(1, avail / W);
+    dev.style.width = W + 'px'; dev.style.height = H + 'px'; dev.style.transform = 'scale(' + k + ')';
+    var wrap = document.getElementById('wrap'); wrap.style.width = (W * k) + 'px'; wrap.style.height = (H * k) + 'px';
+    var sc = document.getElementById('scroller');
+    var y = sc.scrollTop;
+    sc.innerHTML = '<div class="head"><div class="in"><span class="logo">DeshGujarat</span><nav class="nav"><span>Home</span><span>Gujarat</span><span>Business</span><span>Politics</span><span>Faith</span><span>Travel</span><span>India</span></nav></div></div>' + (S.view === 'story' ? story() : front());
+    sc.scrollTop = y;
+    document.getElementById('over').innerHTML = over();
+    var n = S.fill === 'empty'
+      ? 'No adverts: every box with nothing in it closes, so the page reads straight through with no empty space; the floating advert, the bottom bar and the full-screen advert simply do not appear.'
+      : (S.view === 'story'
+          ? (phone ? 'Phone: agency 1 (their In-article box after paragraph 2) + Google 3 (the end box under the story, bottom bar, full-screen). Their Tall and Top Right codes are for computers only.'
+                   : 'Computer: agency 3 (In-article box after paragraph 2, Tall side box, Top Right floating) + Google 3 (the end box under the story, bottom bar, full-screen). Scroll inside the page to see the tall box stay in view.')
+          : 'Front page and section lists: Google after story 5, their In-article code after story 12. On 15 Dec their script put that advert at the end of the page instead; until Playstream places it in this box, the box after story 12 closes and their advert shows at the end of the page.');
+    document.getElementById('note').textContent = n;
+    document.getElementById('showvig').style.display = S.fill === 'filled' ? '' : 'none';
+    var x = document.getElementById('fltx'); if (x) { x.onclick = function () { document.getElementById('flt').style.display = 'none'; }; }
+    var v = document.getElementById('vigx'); if (v) { v.onclick = function () { S.vig = false; render(); }; }
+  }
+  ['view', 'screen', 'fill'].forEach(function (id) {
+    document.getElementById(id).addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) { return; }
+      S[id === 'view' ? 'view' : id === 'screen' ? 'screen' : 'fill'] = b.getAttribute('data-v');
+      [].forEach.call(this.children, function (c) { c.classList.toggle('on', c === b); });
+      if (id !== 'fill') { document.getElementById('scroller').scrollTop = 0; }
+      render();
+    });
+  });
+  document.getElementById('showvig').addEventListener('click', function () { S.vig = true; render(); });
+  window.addEventListener('resize', render);
+  render();
+})();
+</script>
+</body>
+</html>
